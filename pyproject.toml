@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuda-memory-allocator"
+version = "0.1.0"
+description = "A CUDA memory allocator for deep learning, benchmarked against PyTorch's caching allocator."
+readme = "README.md"
+requires-python = ">=3.11"
+# Tools used on the laptop. PyTorch is only needed on Kaggle, where it is preinstalled.
+dependencies = [
+    "kaggle>=2.2",
+    "matplotlib>=3.10",
+]
+
+[tool.setuptools]
+py-modules = []  # scripts are run directly, so there is no package to install

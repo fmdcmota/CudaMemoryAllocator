@@ -1,1 +1,10 @@
 Roadmap.md
+
+.venv/
+__pycache__/
+*.egg-info/
+
+build*/
+*.so
+traces/
+results/kaggle/
